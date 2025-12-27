@@ -6,9 +6,11 @@
     "dev": "bun run --watch src/index.ts"
   },
   "dependencies": {
+    "@elysiajs/cors": "^1.4.0",
+    "@smaq/auth": "workspace:*",
+    "@smaq/db": "workspace:*",
     "drizzle-zod": "^0.8.3",
     "elysia": "latest",
-    "@smaq/db": "workspace:*",
     "pg": "^8.16.3"
   },
   "devDependencies": {

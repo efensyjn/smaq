@@ -1,0 +1,24 @@
+{
+  "name": "@smaq/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@smaq/config": "workspace:*"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "better-auth": "^1.4.9",
+    "@smaq/db": "workspace:*"
+  }
+}
