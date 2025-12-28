@@ -12,8 +12,10 @@ export const auth = betterAuth({
     github: { 
       clientId: process.env.GITHUB_CLIENT_ID as string,
       clientSecret: process.env.GITHUB_CLIENT_SECRET as string,
-      callbackUrl: "http://localhost:5173/auth/callback/github",
     }, 
+  },
+  emailAndPassword: { 
+    enabled: true, 
   },
   trustedOrigins: [
     "http://localhost:5173"
