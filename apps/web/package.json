@@ -21,6 +21,8 @@
 		"vite": "^7.2.6"
 	},
 	"dependencies": {
-		"better-auth": "^1.4.9"
+		"@tailwindcss/vite": "^4.1.18",
+		"better-auth": "^1.4.9",
+		"tailwindcss": "^4.1.18"
 	}
 }

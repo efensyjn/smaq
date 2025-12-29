@@ -20,26 +20,49 @@
   }
 </script>
 
-<div>
-  <h1>Login</h1>
+<div class="min-h-screen flex items-center justify-center bg-gray-900 px-4">
+  <div class="w-full max-w-md bg-gray-800 rounded-2xl shadow-xl p-8">
+    <h1 class="text-2xl font-bold text-center text-white mb-6">
+      Welcome Back
+    </h1>
 
-  <form on:submit|preventDefault={login}>
-    <input
-      type="email"
-      placeholder="Email"
-      bind:value={email}
-      required
-    />
+    <form on:submit|preventDefault={login} class="space-y-4">
+      <input
+        type="email"
+        placeholder="Email"
+        bind:value={email}
+        required
+        class="w-full px-4 py-2 rounded-lg bg-gray-700 text-white
+               placeholder-gray-400 border border-gray-600
+               focus:outline-none focus:ring-2 focus:ring-blue-500"
+      />
 
-    <input
-      type="password"
-      placeholder="Password"
-      bind:value={password}
-      required
-    />
+      <input
+        type="password"
+        placeholder="Password"
+        bind:value={password}
+        required
+        class="w-full px-4 py-2 rounded-lg bg-gray-700 text-white
+               placeholder-gray-400 border border-gray-600
+               focus:outline-none focus:ring-2 focus:ring-blue-500"
+      />
 
-    <button disabled={loading}>
-      {loading ? "Loggin in..." : "Login"}
-    </button>
-  </form>
+      <button
+        disabled={loading}
+        class="w-full py-2 rounded-lg font-semibold text-white
+               bg-blue-600 hover:bg-blue-700
+               disabled:bg-blue-500 disabled:cursor-not-allowed
+               transition"
+      >
+        {loading ? "Logging in..." : "Login"}
+      </button>
+    </form>
+
+    <p class="text-sm text-gray-400 text-center mt-6">
+      Don’t have an account?
+      <a href="/signup" class="text-blue-400 hover:underline ml-1">
+        Sign Up
+      </a>
+    </p>
+  </div>
 </div>
